@@ -1,0 +1,4 @@
+.vscode/**
+.gitignore
+.editorconfig
+PUBLISH.md
